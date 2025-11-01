@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Page</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        header{
+            background-color: #666;
+            padding: 30px;
+            text-align: center;
+            font-size: 35px;
+            color: white;
+            ;
+        }
+        nav{
+            float: left;
+            width: 30%;
+            height: 300px;
+            background-color: #ccc;
+            padding: 20px;
+        }
+        nav ul{
+            list-style: none;
+            padding: 0;
+        }
+        article{
+            float: left;
+            padding: 20px;
+            width:70%;
+            background-color: #f1f1f1;
+            height: 300px;
+        }
+        section ::after{
+            display: table;
+            content:"";
+            clear: both;
+        }
+        footer{
+            background-color: #777;
+            padding: 10px;
+            text-align: center;
+            color:white;
+    
+        }
+    </style>
+</head>
+<body>
+    <h2>CSS Layout Float</h2>
+    <p>
+        In this example we have created a header ,two columns/boxesand a footer.On small screen
+        the columns will stack on top of each other</p>
+        <P>
+            Resize the browser window and the resposive effect(you will learn more about this 
+            in the next chapter -HTM; Responsive.)</P>
+            <header>
+                <h2>Cities</h2>
+            </header>
+            <section>
+                <nav>
+                    <ul>
+                        <li><a href="#">London</a></li>
+                        <li><a href="#">Paris</a></li>
+                        <li><a href="#">Tokyo</a></li>
+                    </ul>
+                </nav>
+            
+            <article>
+                <h1>london</h1>
+                <p>London is the capital city of England.It is one of the most popular
+                    city in the United Kingdom.It has a population os 13 Million people.</p>
+            </article>
+            </section>
+            <footer>
+                <P>
+                    Footer
+                </P>
+            </footer>
+        
+    
+  
+</body>
+</html>
